@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Collections</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">Collections</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- No cart icon on checkout -->
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding-top: 100px;">
+        <section class="container checkout-container" style="max-width: 900px; margin: 4rem auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+            
+            <div class="checkout-summary fade-in">
+                <h2 style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 2rem;">Order Summary</h2>
+                <div id="checkout-items" style="margin-bottom: 2rem;">
+                    <!-- Injected by JS -->
+                </div>
+                <div id="checkout-total" style="font-size: 1.5rem; font-weight: 600; border-top: 1px solid var(--color-light-gray); padding-top: 1.5rem;">
+                    Total: $0.00
+                </div>
+            </div>
+
+            <div class="checkout-details fade-in" style="transition-delay: 0.2s; background: #f9f9f9; padding: 3rem;">
+                <h2 style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 2rem;">Secure Checkout</h2>
+                <form id="checkout-form">
+                    <div class="form-group">
+                        <label for="checkout-name">Full Name</label>
+                        <input type="text" id="checkout-name" class="form-control" required style="background: white;">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-email">Email Address</label>
+                        <input type="email" id="checkout-email" class="form-control" required style="background: white;">
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout-card">Card Details (Simulated)</label>
+                        <input type="text" id="checkout-card" class="form-control" placeholder="**** **** **** ****" required style="background: white;">
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Complete Purchase</button>
+                    <p style="margin-top: 1rem; font-size: 0.8rem; color: #888; text-align: center;">By completing this purchase, you agree to our bespoke terms of service.</p>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="index.html" class="logo">Collections</a>
+            <p>&copy; 2026 Collections Luxury Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

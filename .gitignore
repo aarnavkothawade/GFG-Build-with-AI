@@ -1,0 +1,8 @@
+# .gitignore — Collections Luxury Fashion
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+Thumbs.db
+node_modules/

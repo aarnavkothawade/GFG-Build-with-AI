@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Collections</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">Collections</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-count" style="display: none;">0</span>
+        </div>
+    </header>
+
+    <!-- Slide-out Cart -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Curated Selection</h3>
+            <span class="close-cart" id="close-cart">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-amount">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn-primary" style="display:block;">Proceed to Checkout</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main style="padding-top: 100px;">
+        <section class="container" style="max-width: 800px; margin: 4rem auto; text-align: center;">
+            <h1 class="display-title fade-in">Our Heritage</h1>
+            <p class="fade-in" style="font-size: 1.1rem; color: var(--color-gray); margin-bottom: 3rem; transition-delay: 0.2s;">
+                Founded on the principles of uncompromising quality and understated elegance, Collections represents the pinnacle of modern luxury.
+            </p>
+            
+            <div class="fade-in" style="transition-delay: 0.4s; text-align: left; margin-bottom: 4rem;">
+                <h2 style="font-family: var(--font-serif); font-size: 2rem; margin-bottom: 1rem;">The Philosophy</h2>
+                <p style="margin-bottom: 1.5rem; line-height: 1.8;">
+                    We believe that true luxury whispers, rather than shouts. Every piece in the Collections collection is meticulously crafted by master artisans using only the finest materials sourced from around the globe. From the precision engineering of our chronographs to the hand-stitched details of our leather goods, we are dedicated to perfection in every form.
+                </p>
+                <p style="line-height: 1.8;">
+                    Our commitment extends beyond aesthetics. We partner with sustainable luxury suppliers to ensure our footprint is as refined as our silhouettes. Collections is more than a brand; it is an investment in timeless sophistication.
+                </p>
+            </div>
+            
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=2000&auto=format&fit=crop" alt="Collections Craftsmanship" class="fade-in" style="width: 100%; height: 400px; object-fit: cover; transition-delay: 0.6s;">
+        </section>
+    </main>
+
+    <!-- Chat UI -->
+    <div class="chat-fab" id="chat-fab">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+    </div>
+
+    <div class="chat-window" id="chat-window">
+        <div class="chat-header">
+            <h3>Collections Concierge</h3>
+            <span class="close-chat" id="close-chat">&times;</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot">Welcome to Collections. I am your personal concierge. How may I assist you today?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Inquire about our collection...">
+            <button id="send-chat">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <a href="index.html" class="logo">Collections</a>
+            <p>&copy; 2026 Collections Luxury Fashion. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
